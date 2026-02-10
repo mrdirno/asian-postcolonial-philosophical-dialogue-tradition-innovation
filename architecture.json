@@ -1,0 +1,160 @@
+{
+  "book_id": "asian-postcolonial-philosophical-dialogue-tradition-innovation",
+  "title": "The Void Deck Gambit",
+  "tagline": "Two old rivals must decipher a dangerous philosophical legacy hidden in the heart of modern Singapore.",
+  "target_words": 70000,
+  "actual_words": 64675,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Weaponization of Tradition",
+    "Dialogue as a Form of Resistance",
+    "The Search for an Authentic Postcolonial Voice",
+    "The Personal Cost of Intellectual Legacy"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Upādhi",
+      "words": 2700
+    },
+    {
+      "ch": 2,
+      "title": "The Shophouse Archive",
+      "words": 2800
+    },
+    {
+      "ch": 3,
+      "title": "The First Cassette",
+      "words": 2600
+    },
+    {
+      "ch": 4,
+      "title": "The Concerned Party",
+      "words": 2500
+    },
+    {
+      "ch": 5,
+      "title": "Goh's Calculus",
+      "words": 2400
+    },
+    {
+      "ch": 6,
+      "title": "The Rojak Method",
+      "words": 2700
+    },
+    {
+      "ch": 7,
+      "title": "Shadow in the Library",
+      "words": 2600
+    },
+    {
+      "ch": 8,
+      "title": "The Penang Recursion",
+      "words": 2900
+    },
+    {
+      "ch": 9,
+      "title": "Elisa's Translation",
+      "words": 2500
+    },
+    {
+      "ch": 10,
+      "title": "The Second Player",
+      "words": 2800
+    },
+    {
+      "ch": 11,
+      "title": "Dialogue with a Ghost",
+      "words": 3000
+    },
+    {
+      "ch": 12,
+      "title": "The Grant Unraveled",
+      "words": 2700
+    },
+    {
+      "ch": 13,
+      "title": "Void Deck, Revisited",
+      "words": 2400
+    },
+    {
+      "ch": 14,
+      "title": "The Sound of Thinking Here",
+      "words": 3100
+    },
+    {
+      "ch": 15,
+      "title": "Bishop Takes Knight",
+      "words": 2600
+    },
+    {
+      "ch": 16,
+      "title": "The Offering",
+      "words": 2500
+    },
+    {
+      "ch": 17,
+      "title": "A Theory of Pawns",
+      "words": 2800
+    },
+    {
+      "ch": 18,
+      "title": "The Bukit Pasoh Siege",
+      "words": 3200
+    },
+    {
+      "ch": 19,
+      "title": "Captain Black",
+      "words": 2300
+    },
+    {
+      "ch": 20,
+      "title": "The Final Recording",
+      "words": 3400
+    },
+    {
+      "ch": 21,
+      "title": "Check",
+      "words": 2600
+    },
+    {
+      "ch": 22,
+      "title": "The Limiting Condition",
+      "words": 2900
+    },
+    {
+      "ch": 23,
+      "title": "Mate",
+      "words": 3100
+    },
+    {
+      "ch": 24,
+      "title": "The Next Game",
+      "words": 2800
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a scene where a minor character (e.g., the aunty with the grocery trolley, the scrolling teenager) overhears a fragment of Ravi and Goh's chess dialogue and is subtly changed by it.",
+      "Create a 'lost' cassette tape transcript from Dr. Chen Kai, featuring his dialogue with a figure from Singapore's past (e.g., a street hawker, a colonial clerk, a early PAP activist).",
+      "Draft a 'polite but hard' email from the mysterious 'minder' to a university ethics committee, formally inquiring about the retrieval of 'research materials.'",
+      "Write a flashback scene of Ravi and Kai's first, fiery argument that led to the founding of 'Disputations Ltd.'"
+    ],
+    "technical": [
+      "Build an interactive 'Rojak Map' of Southeast Asian philosophical concepts mentioned in the text, showing their connections and conflicts.",
+      "Design a text-based game where the player must navigate a dialogue tree to defend the shophouse archive from intellectual appropriation, using logical moves inspired by chess and *upādhi*."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Ruth Ozeki (blending personal narrative with philosophical inquiry)",
+      "Vikram Chandra (layering history, myth, and modern tech)",
+      "Tsitsi Dangarembga (interrogating postcolonial psyche and silence)",
+      "Ursula K. Le Guin (exploring dialogue as a fundamental cultural technology)"
+    ]
+  },
+  "cover_prompt": "Two elderly Chinese men, one in a crisp white singlet and the other in a faded polo shirt, locked in a tense game of chess on a weathered stone table, their hands hovering over the pieces as if conducting a silent debate, [Detailed Scene & Context: set within the iconic, rain-swept void deck of a Singaporean HDB flat, with concrete pillars covered in faded community notices and the ghostly reflections of towering apartment blocks in the puddled floor, a single, strategically placed ancient Chinese philosophy text lies open on a bench beside them, its pages fluttering in the humid wind], [Artistic Style & Medium: in the atmospheric, neo-noir illustrative style of James Jean, blending hyper-realistic detail with symbolic, ethereal elements, rendered in digital painting with the texture of oil on canvas], [Composition & Camera: book cover framing, a centered and intimate composition looking down at the table as if the viewer is a silent participant, a dramatic low-angle that emphasizes the towering scale of the housing estate and the men's concentrated isolation within it], [Lighting & Color Palette: cinematic chiaroscuro lighting where a single, stark fluorescent tube from the void deck ceiling creates deep, dramatic shadows across the men's faces and the chessboard, color palette of humid jade greens, concrete greys, and the warm, sickly yellow of artificial light, punctuated by the crimson of a single chess piece], masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
